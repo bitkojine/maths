@@ -1,5 +1,5 @@
 name = "ivanisvili"
-defaultTargets = ["Ivanisvili"]
+defaultTargets = ["Ivanisvili", "SqrtTwo"]
 [leanOptions]
 warningAsError = true
 
@@ -10,4 +10,9 @@ rev = "v4.19.0"
 
 [[lean_lib]]
 name = "Ivanisvili"
+srcDir = "projects/ivanisvili"
 globs = ["Ivanisvili", "Ivanisvili.+"]
+
+[[lean_lib]]
+name = "SqrtTwo"
+srcDir = "projects/sqrt-two"
